@@ -94,6 +94,11 @@ src/
 ├── types/              # TypeScript type definitions
 └── App.tsx             # Main application component
 ```
+## .env
+The .env has this schema
+- VITE_SUPABASE_URL=https://YourUrl.supabase.co
+- VITE_SUPABASE_ANON_KEY=YourAnonKey
+
 
 ## Build for Production
 
@@ -110,6 +115,11 @@ The application uses a comprehensive design system with:
 - Consistent spacing and typography
 - Professional gradients and shadows
 - Dark/light mode support (CSS variables)
+
+## Database and backend
+The application uses supabase as the backend and batabase
+- It is a lightweight
+- Supports both frontend and backend
 
 
 ## Browser Support
