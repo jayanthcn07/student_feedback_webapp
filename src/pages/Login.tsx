@@ -94,9 +94,9 @@ export const Login = () => {
           </div>
 
           <div className="mt-4 p-4 bg-muted rounded-lg">
-            <p className="text-xs text-muted-foreground font-medium mb-2">Demo Credentials:</p>
+            <p className="text-xs text-muted-foreground font-medium mb-2">Credentials:</p>
             <div className="text-xs space-y-1">
-              <p><strong>Admin:</strong> admin@eduplatform.com / Admin123!</p>
+              <p><strong>Admin:</strong> Admin's email / Admin's password</p>
               <p><strong>Student:</strong> Register a new account</p>
             </div>
           </div>
